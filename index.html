@@ -1,161 +1,478 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Emily Gupta</title>
-<meta name="description" content="Portfolio of Emily Gupta, a psychology and studio arts student at Loyola Marymount University: research, clinical experience, volunteering and art.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> Consciousness & Cognition Research Group </title>
+<meta name="description" content="[One sentence about what your group studies.]">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1e25);--ink:light-dark(#14262d,#e6eff1);--soft:light-dark(#4a5f67,#a9bec5);--field:light-dark(#12485a,#0f3a48);--pale:light-dark(#e4eef0,#132c35);--rule:light-dark(#b9cdd2,#2d4a55);--link:light-dark(#12485a,#f4b3bf);--rose:#f4b3bf}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.15;margin:0;text-wrap:balance}
-h1{font-size:clamp(32px,4.6vw,50px);font-weight:600;line-height:1.08}
-h2{font-size:clamp(27px,3.2vw,36px);font-weight:600}h3{font-size:22px;font-weight:600}
-p{margin:0;max-width:66ch}
-.band{padding:clamp(44px,6vw,80px) max(5vw,20px)}.in{max-width:1160px;margin:auto}
-a:focus-visible,button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style></head><body>
+  :root {
+    --green: #1f5c45;
+    --green-deep: #153f30;
+    --mint: #dcefe3;
+    --orange: #f08a24;
+    --ink: #1c2b25;
+    --paper: #fbfcfa;
+    --head: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+    --body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font: 18px/1.6 var(--body); color: var(--ink); background: var(--paper); }
+  a { color: var(--green); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  h1, h2, h3 { font-family: var(--head); line-height: 1.1; margin: 0 0 .5em; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 
-<style>
-.top{background:var(--field);color:#fff;padding-top:0}
-nav{display:flex;flex-wrap:wrap;gap:0 26px;align-items:center;padding-block:14px;margin-bottom:clamp(28px,5vw,64px)}
-nav b{margin-right:auto;font-weight:600}nav a{color:#fff;text-underline-offset:5px;text-decoration-thickness:1px;padding-block:10px}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.me{width:min(100%,240px);height:auto;border-radius:6px;display:block;margin-bottom:24px}
-details+.by{margin-top:10px}.hero h2{font-size:24px;margin-bottom:10px}.groups{display:flex;flex-wrap:wrap;gap:2px 24px;margin-bottom:12px;font-size:16px}.groups>span{flex:1 1 100%}.groups button{font:500 15px Figtree,sans-serif;min-height:44px;padding:0;border:0;background:none;color:#fff;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.groups button:disabled{opacity:.6}.groups b{margin-right:4px;color:var(--rose)}.hero details p{font-size:15px}.hero a{color:#fff;text-underline-offset:4px}#screen{white-space:nowrap;font-size:min(1em,3.6vw)}@media(max-width:680px){#screen{font-size:min(1em,7vw)}}
-.hero p{margin-top:20px;color:#dbe9ec;font-size:18px}
-.screen>*{grid-area:1/1}#mask{width:8em;height:auto;visibility:hidden}#mask.on{visibility:visible}
-.screen{background:#f3f3f3;color:#10191c;border:10px solid #0a2831;border-radius:12px;aspect-ratio:16/9;display:grid;place-items:center;font:600 clamp(26px,4.4vw,46px)/1 Figtree,sans-serif}
-.steps{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:16px 0 0;padding:0}
-.steps li{font-size:13px;line-height:1.3;border-top:3px solid #5d8795;padding-top:7px;color:#dbe9ec}
-.steps li.on{border-color:var(--rose);color:#fff}
-.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
-.ctl button{font:600 16px Figtree,sans-serif;min-height:46px;padding:0 20px;border:0;border-radius:6px;background:var(--rose);color:#14262d;cursor:pointer}
-.ctl button:disabled{opacity:.6;cursor:default}
-.ctl .ans{background:none;color:#fff;box-shadow:inset 0 0 0 2px #8fb3bd}
-.hero .say{font-size:16px;line-height:1.45;margin-top:14px;min-height:3em;color:#fff}
-.hero .note{font-size:14px;margin-top:12px;color:#bcd3d9}
-@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}nav b{flex-basis:100%}nav{column-gap:16px}nav a{font-size:16px}.ctl{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ctl .ans{min-height:58px}.ctl .wide{grid-column:1/-1}nav{row-gap:0}nav a{padding-block:8px}}
-</style>
-<header class="band top"><div class="in">
-<nav aria-label="Sections"><b>Emily Gupta</b><a href="#research">Research</a><a href="#experience">Experience</a><a href="#art">Art</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
-<div class="hero"><div>
-<img class="me" src="headshot.jpg" width="720" height="900" alt="Portrait of Emily Gupta">
-<h1>Emily Gupta</h1>
-<p>I have always wanted a career helping others, and my love for psychology has developed from that. I enjoy a mix of research, clinical work and volunteering to experience different populations. Art is also how I express myself, and it gives me another way to understand how people see, feel and communicate.</p>
-<p>I am a junior at LMU double-majoring in Psychology and Studio Arts. I joined the <a href="https://lmuconsciousnessandcognition.github.io/">C&amp;C group</a> in January 2025 and I have particularly enjoyed designing experimental stimuli, running study sessions, and translating findings into research writing. After graduating in the spring of 2028, I plan to pursue a Ph.D. to continue exploring these questions through advanced research.</p>
-</div>
-<section aria-label="Human-AI interaction study demonstration"><h2>Semantic Categorization Task</h2>
-<div class="groups"><span><b>Rhubarb</b> <span id="gu">petiole, tannins, perennial, oxalic acid</span></span><span><b>Plankton</b> <span id="gd">diatom, copepods, autotrophs, mixotrophy</span></span><button id="swap" type="button">Change words</button></div>
-<div class="screen"><img id="mask" src="mask.png" alt="" width="324" height="89"><span id="screen">copepods</span></div>
-<ol class="steps" id="steps"><li>Fixation<br>mark</li><li>Mask<br>333 ms</li><li>Prime<br>133 ms</li><li>Mask<br>17 ms</li><li class="on">Target<br>300 ms</li></ol>
-<div class="ctl"><button id="run" class="wide" type="button">Run a trial</button><button id="up" class="ans" type="button" disabled>Rhubarb (R)</button><button id="dn" class="ans" type="button" disabled>Plankton (P)</button></div>
-<p class="say" id="say" aria-live="polite">Learn the two groups, then sort the lowercase word as fast as you can. Press R for rhubarb or P for plankton.</p>
-<details><summary>How the task works</summary><p>Critically for the hypothesis test in this experiment, all of the primes in each block were either pleasant or unpleasant in meaning, thus creating an either positive or negative affective semantic environment within each block.</p><p>The primes were presented in upper case and the targets in lower case to make clear which word participants were to respond to.</p></details>
-<p class="note">A simplified version of the trial sequence from my 2026 WPA poster. Browser timing is approximate.</p>
-</section></div></div></header>
+  header.nav { position: sticky; top: 0; z-index: 10; background: var(--green-deep); }
+  .nav .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 12px; padding-bottom: 12px; }
+  .nav .brand { font: 800 1.2rem var(--head); color: #fff; text-decoration: none; }
+  .nav ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; margin: 0; padding: 0; }
+  .nav li a { color: var(--mint); text-decoration: none; font-weight: 600; }
+  .nav li a:hover { color: var(--orange); }
 
-<style>
-.in>h2{margin-bottom:clamp(24px,3vw,40px)}
-.alt{background:var(--pale)}.sub{margin-top:52px}summary{cursor:pointer;font-weight:600;padding-block:10px}details p{margin-top:10px}details+.by{margin-top:10px}
-.lists small{display:block;font-size:14px;color:var(--soft);margin-top:2px}
-.row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,72px);align-items:center;padding-block:36px;border-top:1px solid var(--rule)}
-.row.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.row.wide{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.row.wide.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.row.flip>:first-child{order:2}.in>.row:last-child{padding-bottom:0}
-.lede{max-width:none;margin:-12px 0 32px;font-size:18px}.also{max-width:none;border-top:1px solid var(--rule);padding-top:24px}.row time span{display:inline-block;margin-left:12px;padding:1px 10px;border:1px solid var(--rule);border-radius:4px;font-size:14px;color:var(--ink)}.row time{display:block;color:var(--soft);font-size:16px;margin-bottom:4px}.row h3{font-size:clamp(22px,2.2vw,26px)}.by{font-size:15px;color:var(--soft)}.row p{margin-top:12px}.row h3+.by{margin-top:6px}
-.row ul{margin:10px 0 0;padding-left:1.1em}.row li{padding-block:4px}.row a{color:var(--link);text-underline-offset:4px;overflow-wrap:anywhere}
-.row figure{margin:0;width:100%;max-width:calc(var(--r)*480px);justify-self:end}.row.flip>figure{justify-self:start}.row figure img{width:100%;height:auto;display:block;border-radius:4px}.row .logo,.row.flip>.logo{max-width:280px;justify-self:center}.vids{display:grid;gap:22px}.vids video{width:100%;height:auto;display:block;border-radius:4px;border:1px solid var(--rule);background:#f0f0f0}.row.clear figure{max-width:340px;justify-self:center}
-figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:8px}
-.slot{aspect-ratio:4/3;border:2px dashed var(--soft);border-radius:4px;display:grid;place-content:center;text-align:center;font-size:15px;color:var(--soft)}
-.row figure .dk{display:none}:root[data-theme=dark] .row figure .lt{display:none}:root[data-theme=dark] .row figure .dk{display:block}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .row figure .lt{display:none}:root:not([data-theme=light]) .row figure .dk{display:block}}.row .line{border:1px solid var(--rule)}
-.pair{display:flex;gap:18px;align-items:flex-start}.pair figure{flex:var(--r) 1 0;max-width:none}
-@media(max-width:760px){.row,.row.flip,.row.wide,.row.wide.flip{grid-template-columns:minmax(0,1fr)}.row.flip>:first-child{order:0}.row figure,.row.flip>figure{justify-self:start}}
-@media(max-width:480px){.pair{flex-direction:column}.pair figure{flex:none}}
+  .hero { background: var(--green); color: #fff; padding: 80px 0; position: relative; overflow: hidden; }
+  .hero .wrap { display: flex; align-items: flex-start; gap: 48px; position: relative; z-index: 1; }
+  .hero-content { flex: 0 0 45%; min-width: 0; }
+  .hero h1 { font-size: clamp(2.2rem, 4vw, 3.5rem); font-weight: 800; max-width: 11.5em; line-height: 1.05; }
+  .hero p { font-size: 1.25rem; max-width: 52em; color: var(--mint); }
+  .btn { display: inline-block; margin-top: 12px; padding: 14px 26px; background: var(--orange); color: var(--green-deep); font: 700 1rem var(--head); text-decoration: none; border-radius: 999px; }
+  .btn:hover { background: #ffa045; }
+  .hero-buttons { display: flex; flex-wrap: wrap; gap: 0 16px; }
+
+  /* Hero: group members (replaces the old photo gallery) */
+  .hero-team {
+    position: absolute;
+    right: 120px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45%;
+    max-width: 550px;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+  .hero-team figure { grid-column: span 2; margin: 0; text-align: center; }
+  .hero-team figure:nth-child(4) { grid-column: 2 / span 2; }
+  .hero-team figure:nth-child(5) { grid-column: 4 / span 2; }
+  .hero-team .photo {
+    aspect-ratio: 1;
+    border-radius: 50%;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    background: rgba(255,255,255,0.12);
+    border: 3px solid rgba(220,239,227,0.55);
+    box-shadow: 0 12px 25px rgba(13, 40, 31, 0.18);
+    font: 800 2rem var(--head);
+    color: var(--mint);
+  }
+  .hero-team img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .hero-team figcaption { margin-top: 10px; font: 700 1rem/1.2 var(--head); color: #fff; }
+
+  section { padding: 80px 0; scroll-margin-top: 56px; }
+  section h2 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; color: var(--green); }
+  .lead { max-width: 38em; }
+
+  .alt { background: var(--mint); }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 28px; }
+  #people .grid { display: block; }
+  #people .person-row { display: flex; flex-wrap: wrap; gap: 28px; }
+  #people .person-row + .person-row { margin-top: 28px; }
+  #people .person { flex: 1 1 calc(50% - 14px); max-width: calc(50% - 14px); }
+  .person .photo { aspect-ratio: 1; width: 120px; margin-bottom: 12px; border-radius: 50%; overflow: hidden; background: var(--green); display: grid; place-items: center; }
+  .person .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .person h3 { font-size: 1.15rem; margin-bottom: .1em; }
+  .person p { margin: 0; font-size: .95rem; }
+
+  .pubs, .news { list-style: none; padding: 0; margin: 24px 0 0; max-width: 46em; }
+  .pubs li, .news li { padding: 14px 0; border-top: 2px solid var(--green); }
+  .news time { font-weight: 600; color: var(--green); display: block; }
+
+  .join { background: var(--green-deep); color: #fff; }
+  .join h2 { color: #fff; }
+  .join a { color: var(--orange); }
+
+  footer { padding: 28px 0; font-size: .9rem; }
+
+  @media (max-width: 768px) {
+    .hero { overflow: visible; }
+    .hero .wrap { flex-direction: column; gap: 32px; }
+    .hero-team { position: static; width: 100%; max-width: none; transform: none; padding: 0 24px; margin-top: 32px; }
+    .hero-content { flex: 1; }
+    .hero h1 { max-width: none; }
+  }
+
+
+
+  /* Research: split-screen rows (text on one half, image/video on the other) */
+  .research { padding-bottom: 0; }
+  .hero .wrap, .research .wrap, #presentations .wrap, #people .wrap, #news .wrap, #contact .wrap, footer .wrap { max-width: none; padding: 0 48px; }
+  .research h2 { margin-bottom: 8px; }
+  .studies { margin-top: 0; }
+  /* first study sits right under the Research heading */
+  .study-row:first-child .study-text { align-self: start; padding-top: 0; }
+  .study-row:first-child .media { align-self: start; margin-top: 0; }
+  /* desktop: lift the first image. Increase --brain-lift to move it higher, decrease to move it lower */
+  @media (min-width: 769px) {
+    .study-row:first-child .media { --brain-lift: 80px; margin-top: calc(-1 * var(--brain-lift)); }
+  }
+  .study-row { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+  .study-row:nth-child(even) { background: var(--mint); }
+  .study-text { padding: 56px 40px; align-self: center; }
+  .study-row .study-text h3 { font-size: 1.5rem; font-weight: 800; color: var(--green); }
+  .study-tag { color: var(--green-deep); }
+  /* text sits close to the outer edge of the screen */
+  .study-row > .study-text:first-child { padding-left: 48px; }
+  .study-row > .study-text:last-child  { padding-right: 48px; }
+  .media { margin: 48px; align-self: center; aspect-ratio: 4 / 3; position: relative; overflow: hidden; border-radius: 12px; box-shadow: 0 12px 25px rgba(13, 40, 31, 0.18); background: var(--green-deep); }
+  .media img, .media video, .media iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; display: block; }
+  .media-placeholder { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 24px; color: var(--mint); font: 600 1.1rem var(--head); background: repeating-linear-gradient(45deg, rgba(255,255,255,.04) 0 14px, transparent 14px 28px), var(--green); }
+  /* Transparent-background image (e.g. a PNG cutout): no box, shadow, or cropping */
+  .media.clear { background: none; box-shadow: none; border-radius: 0; overflow: visible; }
+  .media.clear img { object-fit: contain; object-position: center top; }
+  .media.clear .media-placeholder { background: none; border: 2px dashed var(--green); border-radius: 12px; color: var(--green); }
+  @media (max-width: 768px) {
+    .hero .wrap, .research .wrap, #presentations .wrap, #people .wrap, #news .wrap, #contact .wrap, footer .wrap { padding: 0 24px; }
+    .study-row { grid-template-columns: 1fr; }
+    .study-row > .study-text:first-child, .study-row > .study-text:last-child { padding: 40px 24px 24px; }
+    .study-row > .study-text { order: 1; }
+    .study-row > .media { order: 2; margin: 0 24px 40px; }
+  }
+
+  /* Two stacked videos with captions, centered beside the text */
+  .media-stack { align-self: center; margin: 48px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px; }
+  .media-stack .media-item { width: 100%; }
+  .media-stack .media { margin: 0; aspect-ratio: 960 / 624; border: 3px solid var(--green-deep); }
+  .media-stack .media video { object-fit: cover; }
+  /* Heading-only text block (pre-COVID section): larger, centered beside the stacked images */
+  .study-row .study-text-heading h3 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; margin: 0; }
+  /* Poster image with a caption underneath (same box as a plain .media) */
+  .media-captioned { align-self: center; margin: 48px; }
+  .media-captioned .media { margin: 0; }
+  @media (max-width: 768px) {
+    .study-row > .media-captioned { order: 2; margin: 0 24px 40px; }
+  }
+  .media-caption { margin: 12px 0 0; text-align: center; font: 600 1rem/1.3 var(--head); color: var(--green-deep); }
+  @media (max-width: 768px) {
+    .study-row > .media-stack { order: 2; margin: 0 24px 40px; }
+  }
+
+  /* Pre-COVID row: centered heading on top, the two photos with captions side by side below */
+  .study-row.study-row-precovid { grid-template-columns: 1fr; }
+  .study-row-precovid > .study-text-heading { padding: 48px 48px 0; text-align: center; }
+  .study-row-precovid > .media-stack { flex-direction: row; align-items: flex-start; margin: 32px 48px 48px; gap: 32px; }
+  .study-row-precovid > .media-stack .media-item { flex: 1 1 0; min-width: 0; }
+  @media (max-width: 768px) {
+    .study-row-precovid > .study-text-heading { padding: 40px 24px 0; }
+    .study-row-precovid > .media-stack { flex-direction: column; margin: 24px 24px 40px; }
+  }
+
+  /* Kit subscribe form: match site fonts and colors */
+  .formkit-form[data-uid="e9677052f9"] .formkit-input,
+  .formkit-form[data-uid="e9677052f9"] .formkit-input::placeholder {
+    font-family: var(--body) !important;
+    font-size: 1rem !important;
+  }
+  .formkit-form[data-uid="e9677052f9"] .formkit-submit,
+  .formkit-form[data-uid="e9677052f9"] .formkit-submit span {
+    font-family: var(--head) !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+  }
+  .formkit-form[data-uid="e9677052f9"] .formkit-alert {
+    font-family: var(--body) !important;
+    font-size: 1rem !important;
+  }
+  .formkit-form[data-uid="e9677052f9"] .formkit-alert-success {
+    background: var(--mint) !important;
+    border-color: var(--green) !important;
+    color: var(--green-deep) !important;
+  }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  /* Three small conference logos (WPA, Psychonomic Society, APS) beside the heading; citations span the full width */
+  #presentations .section-title { display: flex; align-items: center; flex-wrap: wrap; column-gap: 28px; row-gap: 12px; }
+  #presentations .section-title h2 { margin: 0; }
+  #presentations .section-logos { display: flex; align-items: center; gap: 20px; }
+  #presentations .section-logos img { width: 80px; height: auto; flex: none; }
+  #presentations .pubs { max-width: none; }
+  @media (max-width: 768px) {
+    #presentations .section-logos { gap: 14px; }
+    #presentations .section-logos img { width: 56px; }
+  }
+
+  /* Scroll fade-in: sections ease in as they enter the viewport.
+     Only active when JavaScript runs, so the page stays fully visible without it. */
+  .fade-ready .fade-section { opacity: 0; transform: translateY(28px); transition: opacity 0.8s ease, transform 0.8s ease; }
+  .fade-ready .fade-section.is-visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .fade-ready .fade-section { opacity: 1; transform: none; transition: none; }
+  }
 </style>
-<main>
-<section class="band" id="research"><div class="in"><h2>Research &amp; Clinical Experience</h2>
-<article class="row"><div><time>Jan 2025 - present</time><h3>Consciousness and Cognition Research Assistant</h3><ul><li>Assist with ongoing research on consciousness and cognitive processes under the direction of faculty at LMU by designing, conducting, analyzing, and reporting the findings of a new experiment each semester.</li><li>Designed, coded, and published a website for the Consciousness and Cognition research group using HTML/CSS and GitHub, showcasing lab publications and conference posters (<a href="https://lmuconsciousnessandcognition.github.io/">https://lmuconsciousnessandcognition.github.io/</a>).</li><li>Presented our Human-AI interaction study as first author at the 2026 Western Psychological Association convention, supported by the Monica Lester Conference Funding Award and BCLA Student Conference Travel Funding.</li></ul></div><figure style="--r:1.042"><img src="wpa-2026.jpg" width="1100" height="1056" alt="Katelin Dunagan and Emily Gupta standing beside their poster at the 2026 WPA convention"><figcaption>Gupta, Dunagan, &amp; Abrams (2026). <a href="https://lmuconsciousnessandcognition.github.io/WPA2026GuptaDunaganAbrams.pdf">Poster</a> presented at the Western Psychological Association convention.</figcaption></figure></article>
-<article class="row flip"><div><time>Sep 2026 – Nov 2026</time><h3>Clinical Shadowing and Student Intern</h3><p class="by">Psychological Care &amp; Healing (PCH)</p><ul><li>Attended weekly multidisciplinary case consultation sessions alongside clinicians, shadowed exposure coaching sessions, and deepened my understanding of evidence-based modalities such as Acceptance and Commitment Therapy (ACT) and Exposure and Response Prevention (ERP).</li><li>Gained insight into how clinicians from different disciplines work together on a client’s care, strengthening my interest in clinical work.</li></ul></div><figure style="--r:1.333"><img src="pch.jpg" width="1200" height="900" loading="lazy" alt="Psychological Care &amp; Healing sign on the wall at PCH"></figure></article>
-<h2 class="sub">Research Projects</h2>
-<article class="row"><div><h3>Human-AI Interaction and Its Effects on Semantic Categorization</h3><p class="by">Conducted in the FA25 semester</p>
-<p>Engagement with Artificial Intelligence (AI) has increased dramatically in recent years. AI conversational agents or chatbots, in their attempt to mimic human speech, are trained to have strong positive emotional valence. Research shows that human users mimic or align with AI speech patterns. We investigated whether repeated exposure to this positive emotional valence during learning with an AI would influence later semantic categorization performance, specifically whether items learned in a positive-valence context would be retrieved more effectively in a similarly positive test environment.</p>
-<details><summary>Method and findings</summary><p>In the research reported here, participants engaged in three days of structured voice-based interaction with ChatGPT-5 designed to convey positive emotional valence while learning two scientific categories (rhubarb and plankton). Participants then completed an in-person masked priming categorization task. The primes formed blocks of trials that created either a positive test environment or a negative test environment, with all primes within a block sharing the same valence. Following each prime, participants categorized a target word as either a rhubarb-related term or a plankton-related term.</p><p>The priming manipulation was intended to test whether the AI’s positive valence had been internalized: if so, participants should perform better when the emotional tone of the test environment matched the positive tone of the AI learning environment. The predicted effect emerged as marginally significant (two-tailed p = .068). These findings provide preliminary evidence that emotional valence conveyed by AI during learning may shape subsequent cognitive processing, with retrieval showing sensitivity to the match between the AI’s positive tone and the emotional tone of the testing context.</p></details>
-</div><figure style="--r:1.333"><a href="https://lmuconsciousnessandcognition.github.io/WPA2026GuptaDunaganAbrams.pdf"><img class="line" src="wpa-poster.jpg" width="1800" height="1350" loading="lazy" alt="Poster titled Human-AI Interaction and the Internalization of Positive Valence in Semantic Categorization. Opens the PDF"></a><figcaption>Gupta, E., Dunagan, K., &amp; Abrams, R.L. (2026, April 30-May 3) <a href="https://lmuconsciousnessandcognition.github.io/WPA2026GuptaDunaganAbrams.pdf">Human-AI Interaction and the Internalization of Positive Valence in Semantic Categorization</a>.<br>Poster presented at the Western Psychological Association 106th Annual Convention, Tacoma, WA.</figcaption></figure></article>
-<article class="row flip clear"><div><h3>Acquisition of Novel Spatial Mappings Into Language Systems: Evidence from Masked Priming</h3><p class="by">Conducted in the FA26 semester</p><p>Whether abstract concepts can be mapped to space in brain linguistic systems that operate through automatic processing is unresolved. Saponaro et al. (2026) found that masked primes affected responses only for mappings entrenched in language. Morgan and Abrams (2021), however, showed that newly-learned words produced masked category priming, suggesting greater flexibility. The current research used a masked priming task to test whether arbitrary spatial mappings with no linguistic entrenchment can be acquired and processed automatically.</p>
-<details><summary>Method and findings</summary><p>Participants completed training phases associating fruit words with vertical (“up” or “down”) spatial positions, progressing from paired words with directional arrows and AI-generated imagery to single-word categorization without cues. They then completed a priming task where they categorized visible targets as up or down; each target was preceded by a masked prime.</p><p>Responses were faster on congruent than incongruent trials. In a visibility task that followed, prime visibility was near chance but significantly above it, indicating borderline prime visibility.</p><p>These results suggest that novel linguistic structures more complex than individual words can be rapidly acquired in brief training and subsequently accessed automatically under conditions of borderline visibility.</p></details>
-<p class="by">Gupta, E., Dunagan, K., Chaffin, M., Bream, C., &amp; Abrams, R.L. (2027, April). Acquisition of Novel Spatial Mappings Into Language Systems: Evidence from Masked Priming. Poster under review for the 107th annual convention of the Western Psychological Association, Pasadena, CA.</p>
-<p class="by">Gupta, E., Dunagan, K., Chaffin, M., Bream, C., &amp; Abrams, R.L. (2027, May). Acquisition of Novel Spatial Mappings Into Language Systems: Evidence from Masked Priming. Poster under review for the 39th annual convention of the Association for Psychological Science, Seattle, WA.</p></div><figure style="--r:1.000"><img class="lt" src="brain.png" width="612" height="612" loading="lazy" alt="Line drawing of a pink brain"><img class="dk" src="brain-dark.png" width="612" height="612" loading="lazy" alt="Line drawing of a pink brain"></figure></article>
-<article class="row"><div><h3>Memory Consolidation with Sleep in Associative Learning</h3><p class="by">Conducted in the SP26 semester, not presented</p><p>In the research reported here, participants learned 16 pairs of surreal, AI-generated video scenes (created with Veo) while completing an arithmetic task. They were randomly assigned to one of two schedules. The non-sleep group completed all three 20-minute sessions within a single day. The sleep group completed the third session the following morning, after a full night's sleep. In the final session, participants completed a recognition task in which they chose the matching image for each original pair from a grid that included AI-generated foils. They also completed a masked arithmetic priming task.</p>
-<details><summary>Predictions and findings</summary><p>The study tested two predictions. The first was that sleep would strengthen the associations between paired scenes, producing better recognition in the sleep group. The second was that participants would show unconscious processing of the masked sums, responding faster and more accurately when the sum's parity matched the target's. Neither prediction was supported. The one-day group chose the correct pairs more often (.73) than the two-day group (.54), though this difference was only marginally significant (p = .090), and latency did not differ meaningfully between groups (p = .484). Congruent and incongruent priming trials were nearly identical in both latency and accuracy.</p><p>These findings are more consistent with a simple weakening of associations over time than with sleep-enhanced consolidation. The better performance of the one-day group likely reflects the more recent exposure to the pairs, which may have overwhelmed any strengthening effect of sleep. The priming data provided no evidence of unconscious processing of the masked addition problems.</p></details></div><div class="vids"><figure style="--r:1.538"><video src="sleep-sessions-1-2.mp4" poster="sleep-sessions-1-2.jpg" width="960" height="624" controls muted playsinline preload="metadata" aria-label="Session 1/2 Arithmetic Trials and Video Trial Example"></video><figcaption>Session 1/2 Arithmetic Trials &amp; Video Trial Example</figcaption></figure><figure style="--r:1.538"><video src="sleep-session-3.mp4" poster="recognition-task.jpg" width="1280" height="832" controls muted playsinline preload="metadata" aria-label="Session 3 Arithmetic Trials and Recognition Task Example"></video><figcaption>Session 3 Arithmetic Trials &amp; Recognition Task Example</figcaption></figure></div></article>
-<article class="row flip"><div><h3>Out-of-Home Care with Emotional Attachment Disorders</h3><p class="by">Mini meta-analysis, final project for Advanced Research Methods</p><p>Is being in out-of-home care associated with higher levels of emotional attachment disorder symptoms in children and adolescents? We hypothesize that children in out-of-home care will show higher levels of attachment disorder symptoms than children who have never been in out-of-home care.</p>
-<details><summary>Findings and limitations</summary><p>According to our meta-analysis, children in out-of-home care had statistically significantly more symptoms of Reactive Attachment Disorder (RAD) than children never in care (<i>d̄</i> = 1.16, <i>SE</i> = 0.12, <i>p</i> &lt; .01). Our Cohen's <i>d</i> indicated a large effect, and every study pointed in the same direction (<i>d</i> = 0.86 to 1.40).</p><p>Only five studies were analyzed in this meta-analysis, which limits generalizability and precision of the pooled effect size.</p><p>All five studies were also comprised of European populations, which also limits generalizability.</p></details>
-<p class="by">Emily Gupta, Ella Reinbolt, Isabella Ribeiro</p></div><figure style="--r:1.333"><img src="meta-analysis.jpg" width="1600" height="1200" loading="lazy" alt="Poster titled Out-of-Home Care with Emotional Attachment Disorders"></figure></article>
-</div></section>
-<section class="band alt" id="experience"><div class="in"><h2>Work &amp; Volunteer Experience</h2>
-<article class="row"><div><time>May 2026 - July 2026<span>Employment</span></time><h3>Athena Camp Coach</h3><ul><li>Facilitated socio-emotional development lessons for 25–35 K-2 girl campers, using reading lessons and targeted art projects to foster confidence, communication, and peer friendships.</li><li>Implement positive reinforcement to manage group dynamics and support diverse learning and behavioral needs.</li><li>Deepened my love for working with children and strengthened my goal of a career in psychology supporting their social and emotional growth.</li></ul></div><figure style="--r:0.800"><img src="athena-camp.jpg" width="960" height="1200" loading="lazy" alt="Campers drawing on colorful paper suitcases"><figcaption>Athena Camp project on empathy and immigration: what would you pack if you had to move somewhere new?</figcaption></figure></article>
-<article class="row flip wide"><div><time>Jan 2025 - present<span>Volunteer</span></time><h3>LMU Delta Gamma</h3><p class="by">Director of Committees (Jan 2025-Dec 2025)</p><ul><li>Engage in leadership, philanthropy, and campus involvement, supporting Service for Sight and fundraising for the B+ Foundation.</li><li>Active volunteer at the Blind Children’s Center and Beep Baseball league.</li><li>Implemented 8 new committees to foster inclusion and increase chapter involvement.</li></ul></div><div class="pair"><figure style="--r:1.333"><img src="beep-baseball.jpg" width="1200" height="900" loading="lazy" alt="Beep baseball players and Delta Gamma volunteers on a grass field"><figcaption>San Gabriel Valley Panthers: Pasadena’s competitive beep baseball team for blind and visually impaired athletes, operating under the SoCal Beep Baseball Association (SCBBA).</figcaption></figure><figure style="--r:0.942"><img src="bcc.jpg" width="1130" height="1200" loading="lazy" alt="Emily Gupta kneeling to talk with young children seated outdoors"><figcaption>The Blind Children’s Center (BCC), a nonprofit with inclusive classrooms for young children who are blind or visually impaired and their sighted peers.</figcaption></figure></div></article>
-<article class="row"><div><time>Feb 2027<span>Volunteer</span></time><h3>Special Needs Support</h3><p class="by">International Volunteer HQ, Croatia</p><ul><li>I will support carers and help people with disabilities take part in a wide range of activities and receive more personalized care and attention.</li><li>Daily tasks may include outdoor activities, arts, crafts and cooking sessions, assisting with physical therapy exercises, preparing meals, and offering companionship and daily living support.</li></ul></div><figure class="logo" style="--r:1"><img class="lt" src="ivhq.png" width="510" height="510" loading="lazy" alt="International Volunteer HQ logo"><img class="dk" src="ivhq-dark.png" width="510" height="510" loading="lazy" alt="International Volunteer HQ logo"></figure></article>
-<article class="row flip"><div><time>July 2025 – May 2026<span>Volunteer</span></time><h3>LMU ROAR Peer Mentor</h3><ul><li>As a Peer Mentor for LMU’s ROAR Program with Disability Student Services, I provided one-on-one support to a student by assisting with academic organization, time management, and campus resource navigation over the course of the academic year.</li></ul></div><figure style="--r:.79"><img src="dss.jpg" width="447" height="447" loading="lazy" alt="DSS mission statement: to provide equal access and opportunities for students with established disabilities at LMU"><figcaption>Image: LMU Disability Support Services, @dsslmu on Instagram</figcaption></figure></article>
-<article class="row"><div><time>Oct 2026 – present<span>Volunteer</span></time><h3>LMU Dance Marathon</h3><p class="by">Morale Committee (Oct 2026-present)</p><ul><li>Support B+ heroes and their families while battling childhood cancer through attending organization meetings, fundraising a target milestone, and creating enthusiasm at events.</li><li>Successfully raised $157,695 at LMU during the Lip Sync fundraising event in support of the fight against childhood cancer.</li></ul></div><figure style="--r:1.333"><img src="dance-marathon.jpg" width="1200" height="900" loading="lazy" alt="Group posing outdoors by a white picket fence"><figcaption>Me and fellow Delta Gamma members with our B+ hero, Bella.</figcaption></figure></article>
-<article class="row flip"><div><time>Jan 2026 - present<span>Employment</span></time><h3>LMU Student-Athlete Tutor</h3><ul><li>Provide academic tutoring to student-athletes, supporting coursework comprehension, time management, and study strategies.</li><li>Foster accountability and academic success while maintaining NCAA and university standards.</li><li>Strengthen my ability to listen, build trust, and adapt to how each student learns, skills I will carry into a career in psychology working with children.</li></ul></div><figure style="--r:1.501"><img src="tutoring.jpg" width="1300" height="866" loading="lazy" alt="LMU Athletics Academic Success Center building"><figcaption>LMU Athletics Academic Success Center. Photo: Los Angeles Loyolan</figcaption></figure></article>
-<p class="also"><b>Also:</b> LMU Graduate Admissions Assistant, Sept 2025 - present</p>
-</div></section>
-<style>
-#art{background:var(--field);color:#fff}.say2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px clamp(24px,5vw,72px);font-size:18px}
-.wall{display:flex;align-items:flex-start;gap:clamp(16px,2.5vw,32px);margin-top:36px}.wall figure{margin:0;flex:1 1 0}.wall img,.wall video{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:4px}.wall img[src="sky-sea.jpg"]{object-position:50% 30%}.wall figcaption{color:#dbe9ec;font-size:15px;margin-top:12px}.wall b{display:block;color:#fff;font:600 20px/1.3 Literata,Georgia,serif}
-@media(max-width:680px){.say2{grid-template-columns:minmax(0,1fr)}.wall{flex-direction:column}.wall figure{flex:none;width:100%}}
-</style>
-<section class="band" id="art"><div class="in"><h2>Art</h2>
-<div class="say2"><p>Art and psychology both ask me to pay close attention to people: what they notice, what they feel, and what can be hard to put into words. Making art is how I express myself, and I enjoy creating pieces for my family and friends.</p>
-<p>The two also meet in my work. I design experimental stimuli for my research, and at Athena Camp I used art projects to help campers build confidence, communication, and friendships.</p></div>
-<div class="wall"><figure style="--r:.75"><img src="postcards.jpg" width="960" height="1280" loading="lazy" alt="Framed grid of photo postcards on a blue background, titled Postcards from Emily’s Sophomore Year"><figcaption><b>Postcards from Emily’s Sophomore Year</b>Digital Art final</figcaption></figure>
-<figure style="--r:.8"><video src="make-art.mp4" poster="make-art.jpg" width="512" height="640" controls loop muted playsinline preload="metadata" aria-label="A sculpted hand signing I love you, turning inside a pink wooden frame hung with strands of beads"></video><figcaption><b>Make Art &amp; Spread Love</b>3D Art final</figcaption></figure>
-<figure style="--r:0.562"><img src="sky-sea.jpg" width="731" height="1300" loading="lazy" alt="Digital collage with ocean waves and a plane above, and a sunset sky with a diver, sea turtles and coral below"><figcaption><b>Sky &amp; Sea</b>Collage, Digital Art</figcaption></figure></div>
-</div></section>
-<style>
-.edurow .gpa{margin-top:24px}.edurow{padding-bottom:36px}.edu{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px clamp(24px,5vw,72px);align-items:end}
-.edu h2{margin-bottom:22px}.edu h3+p{margin-top:8px}.gpa{font:600 clamp(56px,8vw,92px)/1 Literata,Georgia,serif;color:var(--link)}
-.lists{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);align-items:start;border-top:1px solid var(--rule);padding-top:30px;margin-top:12px}
-.lists ul{list-style:none;margin:10px 0 0;padding:0}.lists li{padding-block:5px;line-height:1.45}
-@media(max-width:680px){.edu,.lists{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--field);color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}footer.band{padding-block:28px}footer a{color:#fff;overflow-wrap:anywhere}
-</style>
-<section class="band" id="education"><div class="in"><h2>Education</h2>
-<article class="row edurow"><div><h3>Loyola Marymount University</h3><p>Majors: Psychology, Studio Arts<br>2024 - present</p><div class="gpa">3.92</div><p class="by">Grade point average</p></div><figure style="--r:1.333"><img src="lmu.jpg" width="1200" height="900" loading="lazy" alt="Students playing badminton on the lawn in front of Sacred Heart Chapel at LMU"></figure></article>
-<div class="lists"><div><h3>Honor Societies</h3><ul><li>Psi Chi, LMU<small>Honor Society in Psychology for students who achieved academic performance in the top 30% of the department’s majors/minors</small></li><li>Alpha Sigma Nu, LMU<small>National honor society recognizing students for scholarship, loyalty, and service.</small></li><li>Order of Omega, LMU<small>National leadership honor society recognizing the top 3% of fraternity and sorority members for scholarship, leadership, and service.</small></li></ul></div>
-<div><h3>Awards</h3><ul><li>Academic Achievement Scholarship Award<small>Merit-based scholarship awarded by LMU, renewable for up to four years.</small></li><li>Dean’s List<small>Earned a semester GPA of 3.5 or higher in four consecutive semesters, LMU Bellarmine College of Liberal Arts.</small></li><li>Certificate of Volunteer Appreciation<small>Completed 40 service hours as a ROAR peer mentor with LMU Disability Student Services.</small></li></ul></div>
-<div><h3>Grants &amp; Funding</h3><ul><li>Monica Lester Conference Funding Award<small>May 2026</small></li><li>BCLA Student Conference Travel Funding<small>May 2026</small></li></ul></div>
-<div><h3>Skills</h3><ul><li>Research<small>Experimental Design &amp; Execution, Analyzing Research Findings, Data Analysis, Technical Writing &amp; Presentation</small></li><li>Technical<small>Adobe Creative Suite, Google Workspace, Microsoft Office, Canva, Basic use of R, Github</small></li><li>Soft Skills<small>Leadership, Public Speaking, Event Coordination, Team Collaboration</small></li></ul></div>
-<div><h3>Certifications</h3><ul><li>CPR/AED Certified<small>American Red Cross</small></li><li>Social &amp; Behavioral Research<small>Basic/Refresher | CITI Program</small></li></ul></div></div></div></section>
+<script>document.documentElement.classList.add("fade-ready");</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"> LMU Consciousness & Cognition Research Group </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#presentations">Publications &amp; Presentations</a></li>
+        <li><a href="#people">People</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-content">
+        <h1>The Layered Mind: How Levels of Consciousness Build Meaning</h1>
+        <p>We are cognitive science researchers studying how conscious, subconscious, and unconscious mental processes interact to comprehend complex stimuli and extract semantic meaning.</p>
+        <div class="hero-buttons">
+          <a class="btn" href="#research">See our research</a>
+          <a class="btn" href="#news">Subscribe for updates</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-team" aria-label="Our group members">
+      <figure><div class="photo"><img src="RA.PNG" alt="Richard Abrams"></div><figcaption>Richard Abrams</figcaption></figure>
+      <figure><div class="photo"><img src="EG.PNG" alt="Emily Gupta"></div><figcaption>Emily Gupta</figcaption></figure>
+      <figure><div class="photo"><img src="KD.PNG" alt="Katelin Dunagan"></div><figcaption>Katelin Dunagan</figcaption></figure>
+      <figure><div class="photo"><img src="MC.PNG" alt="Mira Chaffin"></div><figcaption>Mira Chaffin</figcaption></figure>
+      <figure><div class="photo"><img src="CB.jpeg" alt="Callie Bream"></div><figcaption>Callie Bream</figcaption></figure>
+    </div>
+  </div>
+
+  <section id="research" class="research">
+    <div class="wrap">
+      <h2>Research</h2>
+    </div>
+    <div class="studies">
+      <div class="study-row">
+        <div class="study-text">
+          <h3> Acquisition of Novel Spatial Mappings into Unconscious Language Systems </h3>
+          <p class="study-tag"><em>Conducting in the FA26 semester</em></p>
+          <p>We are currently conducting a study that investigates whether human learners possess the capability to acquire novel spatial mappings unconsciously. By examining the acquisition of novel spatial relationships without conscious perception, this research tests whether the mechanisms underlying implicit acquisition can establish novel mapping structures that lack prior linguistic entrenchment.</p>
+        </div>
+        <figure class="media clear">
+          <!-- IMAGE: replace the placeholder below with <img src="study1.jpg" alt="Describe the image"> -->
+          <img src="Brain.png" alt="Brain">
+        </figure>
+      </div>
+      <div class="study-row">
+        <div class="media-captioned">
+          <figure class="media">
+            <img src="2026WPA.JPEG" alt="2026Poster">
+          </figure>
+          <p class="media-caption">Gupta, E., Dunagan, K., &amp; Abrams, R.L. (2026, April 30-May 3) <a href="WPA2026GuptaDunaganAbrams.pdf">Human-AI Interaction and the Internalization of Positive Valence in Semantic Categorization</a>.<br>Poster presented at the Western Psychological Association 106th Annual Convention, Tacoma, WA.</p>
+        </div>
+        <div class="study-text">
+          <h3> Human-AI Interaction and Its Effects on Semantic Categorization </h3>
+          <p class="study-tag"><em>Conducted in the FA25 semester</em></p>
+          <p>Engagement with Artificial Intelligence (AI) has increased dramatically in recent years. AI conversational agents or chatbots, in their attempt to mimic human speech, are trained to have strong positive emotional valence. Research shows that human users mimic or align with AI speech patterns. We investigated whether repeated exposure to this positive emotional valence during learning with an AI would influence later semantic categorization performance, specifically whether items learned in a positive-valence context would be retrieved more effectively in a similarly positive test environment. </p>
+
+          <p>In the research reported here, participants engaged in three days of structured voice-based interaction with ChatGPT-5 designed to convey positive emotional valence while learning two scientific categories (rhubarb and plankton).  Participants then completed an in-person masked priming categorization task. The primes formed blocks of trials that created either a positive test environment or a negative test environment, with all primes within a block sharing the same valence. Following each prime, participants categorized a target word as either a rhubarb-related term or a plankton-related term. </p>
+
+          <p>The priming manipulation was intended to test whether the AI’s positive valence had been internalized: if so, participants should perform better when the emotional tone of the test environment matched the positive tone of the AI learning environment. The predicted effect emerged as marginally significant (two-tailed <em>p</em> = .068). These findings provide preliminary evidence that emotional valence conveyed by AI during learning may shape subsequent cognitive processing, with retrieval showing sensitivity to the match between the AI’s positive tone and the emotional tone of the testing context.</p>
+         
+        </div>
+      </div>
+      <div class="study-row">
+        <div class="study-text">
+          <h3> Essential Role of Consciousness in Cross-Language Masked Priming</h3>
+          <p class="study-tag"><em>Conducted in the FA24 semester</em></p>
+          <p> Masked priming is a useful means of assessing the ways in which conscious and unconscious language-processing systems in the brain coordinate and interact. In masked priming procedures, a briefly-flashed masked word prime precedes a closely following target word which participants categorize. Under display conditions that render primes consciously imperceptible, priming effects (facilitation of responses to targets) are interpreted as demonstrating processing that heavily involves unconscious language systems. Such effects, however, seem to depend on recent conscious exposure to the words subsequently presented as the primes, implicating substantial conscious pre-setting of unconscious systems to enable analysis of relatively scant information in light of probabilistic expectations. Findings of masked cross-language priming in bilinguals--where a prime from one language facilitates responding to a target with the same meaning in a second from one language facilitates responding to a target with the same meaning in a second language--have been reported and are especially intriguing in the absence of prior conscious exposure to the words displayed as primes. For example, Nakayama & Lupker in 2018 reported Japanese-English cross-language priming in display conditions that the authors characterized as preventing conscious perceptibility, although perceptibility was not explicitly tested. </p>
+
+          <p> In the research reported here we addressed the question of perceptibility directly, and by extension the role of consciousness. In three experiments along the lines of Nakayama and Lupker, we tested masked cross-language priming among Chinese-English bilinguals and Spanish-English bilinguals. (A third experiment identified optimal display parameters.) In the two cross-language priming experiments, priming effects were observed only when primes were consciously perceptible. Experiment 1 (Chinese-English) yielded significant cross-language priming with 33 ms primes (<em>p</em> = .025) and 50 ms primes (<em>p</em> = .022); in each case the primes were significantly above chance in an explicit test of visibility (<em>p</em> < .05 at both durations). Experiment 2 (Spanish-English), using display parameters designed to be just above and below the threshold for visibility, obtained significant priming from 67 ms primes (<em>p</em> = .011) but not from 33 ms primes (<em>p</em> = .402) where visibility was above chance for the former (<em>p</em> = .002) but not for the latter (<em>p</em> = .590). </p>
+
+          <p> Taken together, these findings suggest that direct conscious perceptibility of masked words is a necessary condition for their processing in cross-language priming paradigms. </p>
+          
+        </div>
+        <div class="media-captioned">
+          <figure class="media">
+            <img src="2025WPA.jpeg" alt="2025Poster">
+          </figure>
+          <p class="media-caption">Chen, M., Cheng, S., Nordfors, E., Mora, A., &amp; Abrams, R. L. (2025, May 1-4). <a href="WPA2025Chenetal.pdf">Essential Role of Consciousness in Cross-Language Masked Priming</a>.<br>Poster presented at the Western Psychological Association 105th Annual Convention, Las Vegas, NV.</p>
+        </div>
+      </div>
+      <div class="study-row">
+        <div class="media-stack">
+          <div class="media-item">
+            <figure class="media">
+              <video controls playsinline preload="metadata" aria-label="Session 1/2 Arithmetic Trials and Video Trial Example">
+                <source src="Sessions1_2.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </figure>
+            <p class="media-caption">Session 1/2 Arithmetic Trials &amp; Video Trial Example</p>
+          </div>
+          <div class="media-item">
+            <figure class="media">
+              <video controls playsinline preload="metadata" aria-label="Session 3 Arithmetic Trials and Recognition Task Example">
+                <source src="Session3.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </figure>
+            <p class="media-caption">Session 3 Arithmetic Trials &amp; Recognition Task Example</p>
+          </div>
+        </div>
+        <div class="study-text">
+          <h3>Memory Consolidation with Sleep in Associative Learning</h3>
+          <p class="study-tag"><em>Conducted in the SP26 semester, not presented</em></p>
+          <p>In the research reported here, participants learned 16 pairs of surreal, AI-generated video scenes (created with Veo) while completing an arithmetic task. They were randomly assigned to one of two schedules. The non-sleep group completed all three 20-minute sessions within a single day. The sleep group completed the third session the following morning, after a full night's sleep. In the final session, participants completed a recognition task in which they chose the matching image for each original pair from a grid that included AI-generated foils. They also completed a masked arithmetic priming task.</p>
+          
+          <p>The study tested two predictions. The first was that sleep would strengthen the associations between paired scenes, producing better recognition in the sleep group. The second was that participants would show unconscious processing of the masked sums, responding faster and more accurately when the sum's parity matched the target's. Neither prediction was supported. The one-day group chose the correct pairs more often (.73) than the two-day group (.54), though this difference was only marginally significant (<em>p</em> = .090), and latency did not differ meaningfully between groups (<em>p</em> = .484). Congruent and incongruent priming trials were nearly identical in both latency and accuracy.</p>
+          
+          <p>These findings are more consistent with a simple weakening of associations over time than with sleep-enhanced consolidation. The better performance of the one-day group likely reflects the more recent exposure to the pairs, which may have overwhelmed any strengthening effect of sleep. The priming data provided no evidence of unconscious processing of the masked addition problems.</p>
+        </div>
+      </div>
+      <div class="study-row study-row-precovid">
+        <div class="study-text study-text-heading">
+          <h3>Want to see what our group looked like pre-COVID?</h3>
+        </div>
+        <div class="media-stack">
+          <div class="media-item">
+            <figure class="media">
+              <img src="Psychonomics2018Martinetal.jpeg" alt="Our research group before COVID">
+            </figure>
+            <p class="media-caption">Martin, S., Morgan, R., Ozmen, K., Abrams, R.L. (2018, November 15-18). Rapid Recruitment of Unconscious Lexical Processing in the Acquisition of Novel Category Exemplars.<br>Poster presented at the Psychonomic Society 59th Annual Meeting, New Orleans, LA.</p>
+          </div>
+          <div class="media-item">
+            <figure class="media">
+              <img src="WPA2019Ozmenetal.JPG" alt="Our research group before COVID, second photo">
+            </figure>
+            <p class="media-caption">Ozmen, K., Morgan, R., O'Connor, K., Pruyser, A., Flanagan, D., Abrams, R.L. (2019, April 25-28) Subword Unconscious Processing Occurs Early in the Learning of Novel Category Exemplars.<br>Poster presented at the Western Psychological Association 99th Annual Convention, Pasadena, CA.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="presentations" class="alt">
+    <div class="wrap">
+      <div class="section-title">
+        <h2>Publications &amp; Presentations</h2>
+        <div class="section-logos">
+          <img src="PsychonomicsLogo.png" alt="Psychonomic Society logo">
+          <img src="WPALogo.png" alt="Western Psychological Association logo">
+          <img src="APSLogo.png" alt="Association for Psychological Science logo">
+        </div>
+      </div>
+      <ul class="pubs">
+        <li style="margin-bottom: 32px;"> Morgan, R. M., &amp; Abrams, R. L. (2021). <a href="https://doi.org/10.1016/j.concog.2021.103205">Recruitment of newly acquired category exemplars into unconscious processing systems is rapid and durable</a>. <em>Consciousness and Cognition, 95</em>.</li>
+        <li> Gupta, E., Dunagan, K., &amp; Abrams, R.L. (2026, April 30-May 3) <a href="WPA2026GuptaDunaganAbrams.pdf">Human-AI Interaction and the Internalization of Positive Valence in Semantic Categorization</a>.<br>Poster presented at the Western Psychological Association 106th Annual Convention, Tacoma, WA.</li>
+        <li> Chen, M., Cheng, S., Nordfors, E., Mora, A., & Abrams, R. L. (2025, May 1-4). <a href="WPA2025Chenetal.pdf">Essential Role of Consciousness in Cross-Language Masked Priming</a>. <br> Poster presented at the Western Psychological Association 105th Annual Convention, Las Vegas, NV.</li>
+        <li> Cheng, S., George, L., Arenson, H., &amp; Abrams, R.L. (2023, April). <a href="WPA2023Chengetal.pdf">Prior Covid-19 infection is associated with performance impairment in a speeded response priming task</a>.<br> Poster presented at the Western Psychological Association 103rd Annual Convention, Riverside, CA.</li>
+        <li> Trudeau, J., Hecht, E., Cheng, S., Cervantes, P., Akgul, A., &amp; Abrams, R.L. (2022, April). Newly-learned words function as subliminal primes after a single learning session.<br> Poster presented at the Western Psychological Association 102nd Annual Convention, Portland, OR.</li>
+        <li> Trudeau, J., Hecht, E., Akgul, E., Cervantes, P., Cheng, S. Abrams, R. L. (2021, April 28-30). <a href="WPA2021Trudeauetal.pdf">The Role of Sleep in the Recruitment of Newly Learned Fish and Flower Words Into Unconscious Processing Systems</a> .<br> Poster presented virtually at the Western Psychological Association 101st Annual Convention. </li>
+        <li> Trudeau, J., Vishnevsky, S., &amp; Abrams, R.L. (2021, April). Extended-release opioids increase risk of delirium by sustaining dopamine/acetylcholine imbalance.<br> Poster presented at the Western Psychological Association 101st Annual Convention, Las Vegas, NV.</li>
+        <li> Morgan, R., Flanagan, D., Pruyser, A., Amendola, L., Abrams, R. L. (2020, October 28-31). <a href="WPA2020Morganetal.pdf">The Role of Consolidation and Relearning in Unconscious Priming From Newly-Acquired Category Examples</a> .<br> Poster presented virtually at the Western Psychological Association 100th Annual Convention. </li>
+        <li> Pruyser, A., Flanagan, D., Aniceto, S., Morgan, R., &amp; Abrams, R. L. (2020). <a href="APS2020Pruyseretal.pdf">Rapid and durable recruitment of novel category exemplars into lexical unconscious processing</a>.<br> Poster presented at the 32nd Annual Meeting of the Association for Psychological Science, Chicago, IL. (Conference cancelled)</li>
+        <li> Morgan, R., Ozmen, K. A., O’Connor, K., Flanagan, D., Pruyser, A., &amp; Abrams, R. L. (2019, November). Relearning as a necessary precondition for the unconscious processing of newly-learned category exemplars.<br> Poster presented at the Psychonomic Society 60th Annual Meeting, Montreal, QC.</li>
+        <li> Ozmen, K. A., Morgan, R., O’Connor, K., Pruyser, A., Flanagan, D., &amp; Abrams, R. L. (2019, April). Subword unconscious processing occurs early in the learning of novel category exemplars.<br> Poster presented at the Western Psychological Association 99th Annual Convention, Pasadena, CA.</li>
+        <li> Morgan, R., Ozmen, K. A., Martin, S., &amp; Abrams, R. L. (2018). Rapid recruitment of unconscious lexical processing in the acquisition of novel category exemplars.<br> Poster presented at the Psychonomic Society 59th Annual Meeting, New Orleans, LA.</li>
+</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="people">
+    <div class="wrap">
+      <h2>People</h2>
+      <div class="grid">
+        <div class="person-row">
+          <div class="person"><div class="photo" aria-hidden="true"><img src="RA.PNG" alt="Richard Abrams"></div><h3> Richard Abrams </h3><p>Richard Abrams received a Ph.D. in Cognition & Perception in 2000 from the University of Washington, where his graduate supervisor was Anthony Greenwald. He then did a two-year postdoc in Anthony Greenwald's lab. His current research interests focus on the coordination of conscious and unconscious cognitive systems in the processing of visual language. In his free time he enjoys playing Bach fugues on the piano and romping with his Jack Russell Terrier, Leo.</p></div>
+          <div class="person"><div class="photo" aria-hidden="true"><img src="EG.PNG" alt="Emily Gupta"></div><h3> Emily Gupta </h3><p>Emily is a junior at LMU double-majoring in Psychology and Studio Arts. She joined the C&C group in January 2025 and she has particularly enjoyed designing experimental stimuli, running study sessions, and translating findings into research writing. After graduating in the spring of 2028, she plans to pursue a Ph.D. to continue exploring these questions through advanced research. Outside the lab, Emily stays active through interning at PCH Treatment Center, philanthropy with her sorority, and tutoring LMU student-athletes. In her free time she enjoys taking [solidcore] classes, creating art for family and friends, and swimming in the ocean.</p> </div>
+        </div>
+        <div class="person-row">
+          <div class="person"><div class="photo" aria-hidden="true"><img src="KD.PNG" alt="Katelin Dunagan"></div><h3> Katelin Dunagan </h3><p>Katelin is a senior at LMU majoring in Psychology with minors in Computer Science and Business Administration. She joined the C&C group in August 2025, where she develops research methods and stimuli and is primarily responsible for coding experimental scripts in Inquisit. Her research interests center on Human-AI interaction, and she plans to pursue a master’s degree in Human Factors Psychology. Outside the lab, she is involved in Espérer Service Organization, which focuses on environmental justice and human trafficking awareness, and is a member of the Jesuit honor society Alpha Sigma Nu. In her free time, she enjoys playing guitar and playing with her dogs.</p></div>
+          <div class="person"><div class="photo" aria-hidden="true"><img src="MC.PNG" alt="Mira Chaffin"></div><h3> Mira Chaffin </h3><p>Mira is a senior at LMU majoring in Psychology with a minor in Cognitive Science. She joined the C&C group in February of 2026, and has enjoyed the collaborative process of designing stimuli and refining research methods. After graduating in the spring of 2027, she plans to complete a post-baccalaureate program in preparation for medical school, with a particular interest in neurology, and to continue building her research experience along the way. Beyond the lab, Mira is an active member of LMU’s mental health service organization, Agape, and volunteers with Crisis Text Line. In her free time, she enjoys baking, staying active, and exploring the outdoors.</p></div>
+        </div>
+        <div class="person-row">
+          <div class="person"><div class="photo" aria-hidden="true"><img src="CB.jpeg" alt="Callie Bream"></div><h3> Callie Bream </h3><p> Callie is a senior at LMU majoring in Psychology, with minors in Philosophy and Applied Developmental Psychology. She joined the C&C group in August of 2026 and has been assisting with the conduction of experiments by helping to design methods, test stimuli, and support the research process.  After graduating in the spring of 2027, she plans to apply for Clinical Psychology doctorate programs with hopes of becoming a pediatric psychotherapist. Callie stays busy by volunteering at the LMU Children’s center, tutoring elementary schoolers, and playing on the LMU Women’s Club Basketball team. She enjoys the outdoors, cooking, and traveling, and is aiming to have a strong finish to her undergraduate studies. </p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <h2>Latest news</h2>
+      <p>Subscribe to receive an email when we have updates to share!</p>
+      <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
+      <form action="https://app.kit.com/forms/10016584/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="10016584" data-uid="e9677052f9" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription (it likely went to spam).&quot;,&quot;redirect_url&quot;:&quot;&quot;},&quot;analytics&quot;:{&quot;google&quot;:null,&quot;fathom&quot;:null,&quot;facebook&quot;:null,&quot;segment&quot;:null,&quot;pinterest&quot;:null,&quot;sparkloop&quot;:null,&quot;googletagmanager&quot;:null},&quot;modal&quot;:{&quot;trigger&quot;:&quot;timer&quot;,&quot;scroll_percentage&quot;:null,&quot;timer&quot;:5,&quot;devices&quot;:&quot;all&quot;,&quot;show_once_every&quot;:15},&quot;powered_by&quot;:{&quot;show&quot;:false,&quot;url&quot;:&quot;https://kit.com/features/forms?utm_campaign=poweredby&amp;utm_content=form&amp;utm_medium=referral&amp;utm_source=dynamic&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false},&quot;return_visitor&quot;:{&quot;action&quot;:&quot;show&quot;,&quot;custom_content&quot;:&quot;&quot;},&quot;slide_in&quot;:{&quot;display_in&quot;:&quot;bottom_right&quot;,&quot;trigger&quot;:&quot;timer&quot;,&quot;scroll_percentage&quot;:null,&quot;timer&quot;:5,&quot;devices&quot;:&quot;all&quot;,&quot;show_once_every&quot;:15},&quot;sticky_bar&quot;:{&quot;display_in&quot;:&quot;top&quot;,&quot;trigger&quot;:&quot;timer&quot;,&quot;scroll_percentage&quot;:null,&quot;timer&quot;:5,&quot;devices&quot;:&quot;all&quot;,&quot;show_once_every&quot;:15}},&quot;version&quot;:&quot;5&quot;}" min-width="400 500 600 700 800"><div data-style="clean"><ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul><div data-element="fields" data-stacked="false" class="seva-fields formkit-fields"><div class="formkit-field"><input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Email Address" required="" type="email" style="color: rgb(0, 0, 0); border-color: rgb(227, 227, 227); border-radius: 4px; font-weight: 400;"></div><button data-element="submit" class="formkit-submit formkit-submit" style="color: rgb(227, 227, 227); background-color: rgb(21, 63, 48); border-radius: 4px; font-weight: 400;"><div class="formkit-spinner"><div></div><div></div><div></div></div><span class="">Subscribe</span></button></div></div><style>.formkit-form[data-uid="e9677052f9"] *{box-sizing:border-box;}.formkit-form[data-uid="e9677052f9"]{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}.formkit-form[data-uid="e9677052f9"] legend{border:none;font-size:inherit;margin-bottom:10px;padding:0;position:relative;display:table;}.formkit-form[data-uid="e9677052f9"] fieldset{border:0;padding:0.01em 0 0 0;margin:0;min-width:0;}.formkit-form[data-uid="e9677052f9"] body:not(:-moz-handler-blocked) fieldset{display:table-cell;}.formkit-form[data-uid="e9677052f9"] h1,.formkit-form[data-uid="e9677052f9"] h2,.formkit-form[data-uid="e9677052f9"] h3,.formkit-form[data-uid="e9677052f9"] h4,.formkit-form[data-uid="e9677052f9"] h5,.formkit-form[data-uid="e9677052f9"] h6{color:inherit;font-size:inherit;font-weight:inherit;}.formkit-form[data-uid="e9677052f9"] h2{font-size:1.5em;margin:1em 0;}.formkit-form[data-uid="e9677052f9"] h3{font-size:1.17em;margin:1em 0;}.formkit-form[data-uid="e9677052f9"] p{color:inherit;font-size:inherit;font-weight:inherit;}.formkit-form[data-uid="e9677052f9"] ol:not([template-default]),.formkit-form[data-uid="e9677052f9"] ul:not([template-default]),.formkit-form[data-uid="e9677052f9"] blockquote:not([template-default]){text-align:left;}.formkit-form[data-uid="e9677052f9"] p:not([template-default]),.formkit-form[data-uid="e9677052f9"] hr:not([template-default]),.formkit-form[data-uid="e9677052f9"] blockquote:not([template-default]),.formkit-form[data-uid="e9677052f9"] ol:not([template-default]),.formkit-form[data-uid="e9677052f9"] ul:not([template-default]){color:inherit;font-style:initial;}.formkit-form[data-uid="e9677052f9"] .ordered-list,.formkit-form[data-uid="e9677052f9"] .unordered-list{list-style-position:outside !important;padding-left:1em;}.formkit-form[data-uid="e9677052f9"] .list-item{padding-left:0;}.formkit-form[data-uid="e9677052f9"][data-format="modal"]{display:none;}.formkit-form[data-uid="e9677052f9"][data-format="slide in"]{display:none;}.formkit-form[data-uid="e9677052f9"][data-format="sticky bar"]{display:none;}.formkit-sticky-bar .formkit-form[data-uid="e9677052f9"][data-format="sticky bar"]{display:block;}.formkit-form[data-uid="e9677052f9"] .formkit-input,.formkit-form[data-uid="e9677052f9"] .formkit-select,.formkit-form[data-uid="e9677052f9"] .formkit-checkboxes{width:100%;}.formkit-form[data-uid="e9677052f9"] .formkit-button,.formkit-form[data-uid="e9677052f9"] .formkit-submit{border:0;border-radius:5px;color:#ffffff;cursor:pointer;display:inline-block;text-align:center;font-size:15px;font-weight:500;cursor:pointer;margin-bottom:15px;overflow:hidden;padding:0;position:relative;vertical-align:middle;}.formkit-form[data-uid="e9677052f9"] .formkit-button:hover,.formkit-form[data-uid="e9677052f9"] .formkit-submit:hover,.formkit-form[data-uid="e9677052f9"] .formkit-button:focus,.formkit-form[data-uid="e9677052f9"] .formkit-submit:focus{outline:none;}.formkit-form[data-uid="e9677052f9"] .formkit-button:hover > span,.formkit-form[data-uid="e9677052f9"] .formkit-submit:hover > span,.formkit-form[data-uid="e9677052f9"] .formkit-button:focus > span,.formkit-form[data-uid="e9677052f9"] .formkit-submit:focus > span{background-color:rgba(0,0,0,0.1);}.formkit-form[data-uid="e9677052f9"] .formkit-button > span,.formkit-form[data-uid="e9677052f9"] .formkit-submit > span{display:block;-webkit-transition:all 300ms ease-in-out;transition:all 300ms ease-in-out;padding:12px 24px;}.formkit-form[data-uid="e9677052f9"] .formkit-input{background:#ffffff;font-size:15px;padding:12px;border:1px solid #e3e3e3;-webkit-flex:1 0 auto;-ms-flex:1 0 auto;flex:1 0 auto;line-height:1.4;margin:0;-webkit-transition:border-color ease-out 300ms;transition:border-color ease-out 300ms;}.formkit-form[data-uid="e9677052f9"] .formkit-input:focus{outline:none;border-color:#1677be;-webkit-transition:border-color ease 300ms;transition:border-color ease 300ms;}.formkit-form[data-uid="e9677052f9"] .formkit-input::-webkit-input-placeholder{color:inherit;opacity:0.8;}.formkit-form[data-uid="e9677052f9"] .formkit-input::-moz-placeholder{color:inherit;opacity:0.8;}.formkit-form[data-uid="e9677052f9"] .formkit-input:-ms-input-placeholder{color:inherit;opacity:0.8;}.formkit-form[data-uid="e9677052f9"] .formkit-input::placeholder{color:inherit;opacity:0.8;}.formkit-form[data-uid="e9677052f9"] [data-group="dropdown"]{position:relative;display:inline-block;width:100%;}.formkit-form[data-uid="e9677052f9"] [data-group="dropdown"]::before{content:"";top:calc(50% - 2.5px);right:10px;position:absolute;pointer-events:none;border-color:#4f4f4f transparent transparent transparent;border-style:solid;border-width:6px 6px 0 6px;height:0;width:0;z-index:999;}.formkit-form[data-uid="e9677052f9"] [data-group="dropdown"] select{height:auto;width:100%;cursor:pointer;color:#333333;line-height:1.4;margin-bottom:0;padding:0 6px;-webkit-appearance:none;-moz-appearance:none;appearance:none;font-size:15px;padding:12px;padding-right:25px;border:1px solid #e3e3e3;background:#ffffff;}.formkit-form[data-uid="e9677052f9"] [data-group="dropdown"] select:focus{outline:none;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"]{text-align:left;margin:0;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"]{margin-bottom:10px;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] *{cursor:pointer;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"]:last-of-type{margin-bottom:0;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] input[type="checkbox"]{display:none;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] input[type="checkbox"] + label::after{content:none;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] input[type="checkbox"]:checked + label::after{border-color:#ffffff;content:"";}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] input[type="checkbox"]:checked + label::before{background:#10bf7a;border-color:#10bf7a;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] label{position:relative;display:inline-block;padding-left:28px;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] label::before,.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] label::after{position:absolute;content:"";display:inline-block;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] label::before{height:16px;width:16px;border:1px solid #e3e3e3;background:#ffffff;left:0px;top:3px;}.formkit-form[data-uid="e9677052f9"] [data-group="checkboxes"] [data-group="checkbox"] label::after{height:4px;width:8px;border-left:2px solid #4d4d4d;border-bottom:2px solid #4d4d4d;-webkit-transform:rotate(-45deg);-ms-transform:rotate(-45deg);transform:rotate(-45deg);left:4px;top:8px;}.formkit-form[data-uid="e9677052f9"] .formkit-alert{background:#f9fafb;border:1px solid #e3e3e3;border-radius:5px;-webkit-flex:1 0 auto;-ms-flex:1 0 auto;flex:1 0 auto;list-style:none;margin:25px auto;padding:12px;text-align:center;width:100%;}.formkit-form[data-uid="e9677052f9"] .formkit-alert:empty{display:none;}.formkit-form[data-uid="e9677052f9"] .formkit-alert-success{background:#d3fbeb;border-color:#10bf7a;color:#0c905c;}.formkit-form[data-uid="e9677052f9"] .formkit-alert-error{background:#fde8e2;border-color:#f2643b;color:#ea4110;}.formkit-form[data-uid="e9677052f9"] .formkit-spinner{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;height:0px;width:0px;margin:0 auto;position:absolute;top:0;left:0;right:0;width:0px;overflow:hidden;text-align:center;-webkit-transition:all 300ms ease-in-out;transition:all 300ms ease-in-out;}.formkit-form[data-uid="e9677052f9"] .formkit-spinner > div{margin:auto;width:12px;height:12px;background-color:#fff;opacity:0.3;border-radius:100%;display:inline-block;-webkit-animation:formkit-bouncedelay-formkit-form-data-uid-e9677052f9- 1.4s infinite ease-in-out both;animation:formkit-bouncedelay-formkit-form-data-uid-e9677052f9- 1.4s infinite ease-in-out both;}.formkit-form[data-uid="e9677052f9"] .formkit-spinner > div:nth-child(1){-webkit-animation-delay:-0.32s;animation-delay:-0.32s;}.formkit-form[data-uid="e9677052f9"] .formkit-spinner > div:nth-child(2){-webkit-animation-delay:-0.16s;animation-delay:-0.16s;}.formkit-form[data-uid="e9677052f9"] .formkit-submit[data-active] .formkit-spinner{opacity:1;height:100%;width:50px;}.formkit-form[data-uid="e9677052f9"] .formkit-submit[data-active] .formkit-spinner ~ span{opacity:0;}.formkit-form[data-uid="e9677052f9"] .formkit-powered-by[data-active="false"]{opacity:0.35;}.formkit-form[data-uid="e9677052f9"] .formkit-powered-by-convertkit-container{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;width:100%;margin:10px 0;position:relative;}.formkit-form[data-uid="e9677052f9"] .formkit-powered-by-convertkit-container[data-active="false"]{opacity:0.35;}.formkit-form[data-uid="e9677052f9"] .formkit-powered-by-convertkit{-webkit-align-items:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;background-color:#ffffff;border-radius:9px;color:#3d3d3d;cursor:pointer;display:block;height:36px;margin:0 auto;opacity:0.95;padding:0;-webkit-text-decoration:none;text-decoration:none;text-indent:100%;-webkit-transition:ease-in-out all 200ms;transition:ease-in-out all 200ms;white-space:nowrap;overflow:hidden;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:157px;background-repeat:no-repeat;background-position:center;background-image:url("data:image/svg+xml;charset=utf8,%3Csvg width='133' height='36' viewBox='0 0 133 36' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0.861 25.5C0.735 25.5 0.651 25.416 0.651 25.29V10.548C0.651 10.422 0.735 10.338 0.861 10.338H6.279C9.072 10.338 10.668 11.451 10.668 13.824C10.668 15.819 9.219 16.932 8.001 17.226C7.707 17.268 7.707 17.625 8.022 17.688C9.912 18.108 11.088 19.116 11.088 21.321C11.088 23.715 9.429 25.5 6.426 25.5H0.861ZM5.397 23.085C6.825 23.085 7.518 22.224 7.518 21.006C7.518 19.683 6.825 18.948 5.397 18.948H4.2V23.085H5.397ZM5.313 16.617C6.51 16.617 7.245 15.945 7.245 14.601C7.245 13.383 6.51 12.753 5.25 12.753H4.2V16.617H5.313ZM17.9758 23.883C17.9758 23.568 17.6608 23.505 17.5348 23.799C17.0308 24.954 16.1698 25.731 14.5528 25.731C12.8728 25.731 12.0958 24.471 12.0958 22.707V14.937C12.0958 14.811 12.1798 14.727 12.3058 14.727H15.2248C15.3508 14.727 15.4348 14.811 15.4348 14.937V21.657C15.4348 22.581 15.7708 23.022 16.4638 23.022C17.1778 23.022 17.6188 22.581 17.6188 21.657V14.937C17.6188 14.811 17.7028 14.727 17.8288 14.727H20.7478C20.8738 14.727 20.9578 14.811 20.9578 14.937V25.29C20.9578 25.416 20.8738 25.5 20.7478 25.5H18.1858C18.0598 25.5 17.9758 25.416 17.9758 25.29V23.883ZM25.6141 25.29C25.6141 25.416 25.5301 25.5 25.4041 25.5H22.4851C22.3591 25.5 22.2751 25.416 22.2751 25.29V14.937C22.2751 14.811 22.3591 14.727 22.4851 14.727H25.4041C25.5301 14.727 25.6141 14.811 25.6141 14.937V25.29ZM23.9131 13.74C22.8001 13.74 22.0441 12.942 22.0441 11.934C22.0441 10.926 22.8001 10.107 23.9131 10.107C25.0051 10.107 25.7611 10.926 25.7611 11.934C25.7611 12.942 25.0051 13.74 23.9131 13.74ZM26.7883 10.548C26.7883 10.422 26.8723 10.338 26.9983 10.338H29.9173C30.0433 10.338 30.1273 10.422 30.1273 10.548V22.056C30.1273 22.749 30.2533 23.085 30.8203 23.085C31.0093 23.085 31.1983 23.043 31.3663 23.001C31.5133 22.959 31.6183 22.959 31.6183 23.127V25.059C31.6183 25.164 31.5763 25.269 31.4923 25.311C30.9673 25.521 30.2953 25.71 29.5813 25.71C27.7123 25.71 26.7883 24.639 26.7883 22.476V10.548ZM32.4237 14.727C32.8227 14.727 32.9277 14.538 32.9697 14.055L33.1167 12.039C33.1167 11.913 33.2217 11.829 33.3477 11.829H35.8887C36.0147 11.829 36.0987 11.913 36.0987 12.039V14.517C36.0987 14.643 36.1827 14.727 36.3087 14.727H38.2827C38.4087 14.727 38.4927 14.811 38.4927 14.937V16.659C38.4927 16.785 38.4087 16.869 38.2827 16.869H36.0777V22.056C36.0777 22.875 36.5397 23.085 37.0647 23.085C37.4847 23.085 37.9467 22.938 38.3247 22.707C38.4717 22.623 38.5767 22.665 38.5767 22.833V24.828C38.5767 24.933 38.5347 25.017 38.4507 25.08C37.8417 25.458 36.9807 25.71 36.0357 25.71C34.2927 25.71 32.7387 24.912 32.7387 22.476V16.869H31.8567C31.7307 16.869 31.6467 16.785 31.6467 16.659V14.937C31.6467 14.811 31.7307 14.727 31.8567 14.727H32.4237ZM51.3808 14.727C51.5068 14.727 51.5908 14.79 51.6118 14.916L52.3888 19.851L52.5778 21.174C52.6198 21.468 52.9558 21.468 52.9768 21.174C53.0398 20.712 53.0818 20.271 53.1658 19.83L53.8798 14.916C53.9008 14.79 53.9848 14.727 54.1108 14.727H56.6728C56.8198 14.727 56.8828 14.811 56.8618 14.958L54.6778 25.311C54.6568 25.437 54.5728 25.5 54.4468 25.5H51.3178C51.1918 25.5 51.1078 25.437 51.0868 25.311L50.1208 20.082L49.8898 18.633C49.8688 18.444 49.6588 18.444 49.6378 18.633L49.4068 20.103L48.5458 25.311C48.5248 25.437 48.4408 25.5 48.3148 25.5H45.2068C45.0808 25.5 44.9968 25.437 44.9758 25.311L42.8128 14.958C42.7918 14.811 42.8548 14.727 43.0018 14.727H45.9628C46.0888 14.727 46.1728 14.79 46.1938 14.916L46.9288 19.83C47.0128 20.271 47.0758 20.754 47.1388 21.195C47.2018 21.51 47.4748 21.531 47.5378 21.195L47.7478 19.872L48.6088 14.916C48.6298 14.79 48.7138 14.727 48.8398 14.727H51.3808ZM61.1582 25.29C61.1582 25.416 61.0742 25.5 60.9482 25.5H58.0292C57.9032 25.5 57.8192 25.416 57.8192 25.29V14.937C57.8192 14.811 57.9032 14.727 58.0292 14.727H60.9482C61.0742 14.727 61.1582 14.811 61.1582 14.937V25.29ZM59.4572 13.74C58.3442 13.74 57.5882 12.942 57.5882 11.934C57.5882 10.926 58.3442 10.107 59.4572 10.107C60.5492 10.107 61.3052 10.926 61.3052 11.934C61.3052 12.942 60.5492 13.74 59.4572 13.74ZM62.8154 14.727C63.2144 14.727 63.3194 14.538 63.3614 14.055L63.5084 12.039C63.5084 11.913 63.6134 11.829 63.7394 11.829H66.2804C66.4064 11.829 66.4904 11.913 66.4904 12.039V14.517C66.4904 14.643 66.5744 14.727 66.7004 14.727H68.6744C68.8004 14.727 68.8844 14.811 68.8844 14.937V16.659C68.8844 16.785 68.8004 16.869 68.6744 16.869H66.4694V22.056C66.4694 22.875 66.9314 23.085 67.4564 23.085C67.8764 23.085 68.3384 22.938 68.7164 22.707C68.8634 22.623 68.9684 22.665 68.9684 22.833V24.828C68.9684 24.933 68.9264 25.017 68.8424 25.08C68.2334 25.458 67.3724 25.71 66.4274 25.71C64.6844 25.71 63.1304 24.912 63.1304 22.476V16.869H62.2484C62.1224 16.869 62.0384 16.785 62.0384 16.659V14.937C62.0384 14.811 62.1224 14.727 62.2484 14.727H62.8154ZM73.4298 16.323C73.4298 16.638 73.7868 16.68 73.9128 16.407C74.3748 15.315 75.1308 14.496 76.6008 14.496C78.2178 14.496 78.9528 15.609 78.9528 17.373V25.29C78.9528 25.416 78.8688 25.5 78.7428 25.5H75.8238C75.6978 25.5 75.6138 25.416 75.6138 25.29V18.633C75.6138 17.709 75.2778 17.268 74.5848 17.268C73.8708 17.268 73.4298 17.709 73.4298 18.633V25.29C73.4298 25.416 73.3458 25.5 73.2198 25.5H70.3008C70.1748 25.5 70.0908 25.416 70.0908 25.29V10.548C70.0908 10.422 70.1748 10.338 70.3008 10.338H73.2198C73.3458 10.338 73.4298 10.422 73.4298 10.548V16.323Z' fill='%231E1E1E'/%3E%3Cpath d='M100.132 16.3203C105.58 17.3761 107.272 22.4211 107.318 27.4961C107.318 27.6101 107.226 27.7041 107.112 27.7041H100.252C100.138 27.7041 100.046 27.6121 100.046 27.5001C100.026 23.5629 99.3877 20.0896 95.4865 19.9396C95.3705 19.9356 95.2725 20.0276 95.2725 20.1456V27.5001C95.2725 27.6141 95.1806 27.7061 95.0666 27.7061H88.206C88.092 27.7061 88 27.6141 88 27.5001V8.75585C88 8.64187 88.092 8.54989 88.206 8.54989H95.0686C95.1826 8.54989 95.2745 8.64187 95.2745 8.75585V15.7764C95.2745 15.8804 95.3585 15.9644 95.4625 15.9644C95.5445 15.9644 95.6185 15.9104 95.6425 15.8324C97.4081 10.0416 100.709 8.58588 106.07 8.55189C106.184 8.55189 106.276 8.64387 106.276 8.75785V15.7604C106.276 15.8744 106.184 15.9664 106.07 15.9664H100.166C100.066 15.9664 99.9856 16.0464 99.9856 16.1464C99.9856 16.2304 100.048 16.3043 100.132 16.3203ZM118.918 20.7095V16.1704C118.918 16.0564 119.01 15.9644 119.124 15.9644H124.173C124.273 15.9644 124.353 15.8844 124.353 15.7844C124.353 15.6985 124.291 15.6245 124.207 15.6085C120.256 14.8246 118.432 12.5511 118.37 8.75585C118.368 8.64387 118.458 8.54989 118.572 8.54989H125.986C126.1 8.54989 126.192 8.64187 126.192 8.75585V11.9532C126.192 12.0672 126.284 12.1592 126.398 12.1592H130.649C130.763 12.1592 130.855 12.2511 130.855 12.3651V15.7624C130.855 15.8764 130.763 15.9684 130.649 15.9684H126.398C126.284 15.9684 126.192 16.0604 126.192 16.1744V19.8356C126.192 21.1294 126.986 21.5553 128.04 21.5553C129.692 21.5553 131.323 20.8114 131.977 20.4735C132.113 20.4035 132.277 20.5015 132.277 20.6555V26.3543C132.277 26.5063 132.193 26.6463 132.059 26.7183C131.413 27.0582 129.418 28 127.136 28C122.435 27.996 118.918 26.0824 118.918 20.7095ZM109.266 27.4981V16.1704C109.266 16.0564 109.358 15.9644 109.472 15.9644H116.334C116.448 15.9644 116.54 16.0564 116.54 16.1704V27.4981C116.54 27.6121 116.448 27.7041 116.334 27.7041H109.472C109.358 27.7021 109.266 27.6101 109.266 27.4981ZM108.876 11.4913C108.876 13.4189 110.238 14.9826 112.853 14.9826C115.469 14.9826 116.83 13.4189 116.83 11.4913C116.83 9.56369 115.471 8 112.853 8C110.238 8 108.876 9.56369 108.876 11.4913Z' fill='%231E1E1E'/%3E%3C/svg%3E");}.formkit-form[data-uid="e9677052f9"] .formkit-powered-by-convertkit:hover,.formkit-form[data-uid="e9677052f9"] .formkit-powered-by-convertkit:focus{background-color:#ffffff;-webkit-transform:scale(1.025) perspective(1px);-ms-transform:scale(1.025) perspective(1px);transform:scale(1.025) perspective(1px);opacity:1;}.formkit-form[data-uid="e9677052f9"] .formkit-powered-by-convertkit[data-variant="dark"],.formkit-form[data-uid="e9677052f9"] .formkit-powered-by-convertkit[data-variant="light"]{background-color:transparent;border-color:transparent;width:133px;}.formkit-form[data-uid="e9677052f9"] .formkit-powered-by-convertkit[data-variant="light"]{color:#ffffff;background-image:url("data:image/svg+xml;charset=utf8,%3Csvg width='133' height='36' viewBox='0 0 133 36' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0.861 25.5C0.735 25.5 0.651 25.416 0.651 25.29V10.548C0.651 10.422 0.735 10.338 0.861 10.338H6.279C9.072 10.338 10.668 11.451 10.668 13.824C10.668 15.819 9.219 16.932 8.001 17.226C7.707 17.268 7.707 17.625 8.022 17.688C9.912 18.108 11.088 19.116 11.088 21.321C11.088 23.715 9.429 25.5 6.426 25.5H0.861ZM5.397 23.085C6.825 23.085 7.518 22.224 7.518 21.006C7.518 19.683 6.825 18.948 5.397 18.948H4.2V23.085H5.397ZM5.313 16.617C6.51 16.617 7.245 15.945 7.245 14.601C7.245 13.383 6.51 12.753 5.25 12.753H4.2V16.617H5.313ZM17.9758 23.883C17.9758 23.568 17.6608 23.505 17.5348 23.799C17.0308 24.954 16.1698 25.731 14.5528 25.731C12.8728 25.731 12.0958 24.471 12.0958 22.707V14.937C12.0958 14.811 12.1798 14.727 12.3058 14.727H15.2248C15.3508 14.727 15.4348 14.811 15.4348 14.937V21.657C15.4348 22.581 15.7708 23.022 16.4638 23.022C17.1778 23.022 17.6188 22.581 17.6188 21.657V14.937C17.6188 14.811 17.7028 14.727 17.8288 14.727H20.7478C20.8738 14.727 20.9578 14.811 20.9578 14.937V25.29C20.9578 25.416 20.8738 25.5 20.7478 25.5H18.1858C18.0598 25.5 17.9758 25.416 17.9758 25.29V23.883ZM25.6141 25.29C25.6141 25.416 25.5301 25.5 25.4041 25.5H22.4851C22.3591 25.5 22.2751 25.416 22.2751 25.29V14.937C22.2751 14.811 22.3591 14.727 22.4851 14.727H25.4041C25.5301 14.727 25.6141 14.811 25.6141 14.937V25.29ZM23.9131 13.74C22.8001 13.74 22.0441 12.942 22.0441 11.934C22.0441 10.926 22.8001 10.107 23.9131 10.107C25.0051 10.107 25.7611 10.926 25.7611 11.934C25.7611 12.942 25.0051 13.74 23.9131 13.74ZM26.7883 10.548C26.7883 10.422 26.8723 10.338 26.9983 10.338H29.9173C30.0433 10.338 30.1273 10.422 30.1273 10.548V22.056C30.1273 22.749 30.2533 23.085 30.8203 23.085C31.0093 23.085 31.1983 23.043 31.3663 23.001C31.5133 22.959 31.6183 22.959 31.6183 23.127V25.059C31.6183 25.164 31.5763 25.269 31.4923 25.311C30.9673 25.521 30.2953 25.71 29.5813 25.71C27.7123 25.71 26.7883 24.639 26.7883 22.476V10.548ZM32.4237 14.727C32.8227 14.727 32.9277 14.538 32.9697 14.055L33.1167 12.039C33.1167 11.913 33.2217 11.829 33.3477 11.829H35.8887C36.0147 11.829 36.0987 11.913 36.0987 12.039V14.517C36.0987 14.643 36.1827 14.727 36.3087 14.727H38.2827C38.4087 14.727 38.4927 14.811 38.4927 14.937V16.659C38.4927 16.785 38.4087 16.869 38.2827 16.869H36.0777V22.056C36.0777 22.875 36.5397 23.085 37.0647 23.085C37.4847 23.085 37.9467 22.938 38.3247 22.707C38.4717 22.623 38.5767 22.665 38.5767 22.833V24.828C38.5767 24.933 38.5347 25.017 38.4507 25.08C37.8417 25.458 36.9807 25.71 36.0357 25.71C34.2927 25.71 32.7387 24.912 32.7387 22.476V16.869H31.8567C31.7307 16.869 31.6467 16.785 31.6467 16.659V14.937C31.6467 14.811 31.7307 14.727 31.8567 14.727H32.4237ZM51.3808 14.727C51.5068 14.727 51.5908 14.79 51.6118 14.916L52.3888 19.851L52.5778 21.174C52.6198 21.468 52.9558 21.468 52.9768 21.174C53.0398 20.712 53.0818 20.271 53.1658 19.83L53.8798 14.916C53.9008 14.79 53.9848 14.727 54.1108 14.727H56.6728C56.8198 14.727 56.8828 14.811 56.8618 14.958L54.6778 25.311C54.6568 25.437 54.5728 25.5 54.4468 25.5H51.3178C51.1918 25.5 51.1078 25.437 51.0868 25.311L50.1208 20.082L49.8898 18.633C49.8688 18.444 49.6588 18.444 49.6378 18.633L49.4068 20.103L48.5458 25.311C48.5248 25.437 48.4408 25.5 48.3148 25.5H45.2068C45.0808 25.5 44.9968 25.437 44.9758 25.311L42.8128 14.958C42.7918 14.811 42.8548 14.727 43.0018 14.727H45.9628C46.0888 14.727 46.1728 14.79 46.1938 14.916L46.9288 19.83C47.0128 20.271 47.0758 20.754 47.1388 21.195C47.2018 21.51 47.4748 21.531 47.5378 21.195L47.7478 19.872L48.6088 14.916C48.6298 14.79 48.7138 14.727 48.8398 14.727H51.3808ZM61.1582 25.29C61.1582 25.416 61.0742 25.5 60.9482 25.5H58.0292C57.9032 25.5 57.8192 25.416 57.8192 25.29V14.937C57.8192 14.811 57.9032 14.727 58.0292 14.727H60.9482C61.0742 14.727 61.1582 14.811 61.1582 14.937V25.29ZM59.4572 13.74C58.3442 13.74 57.5882 12.942 57.5882 11.934C57.5882 10.926 58.3442 10.107 59.4572 10.107C60.5492 10.107 61.3052 10.926 61.3052 11.934C61.3052 12.942 60.5492 13.74 59.4572 13.74ZM62.8154 14.727C63.2144 14.727 63.3194 14.538 63.3614 14.055L63.5084 12.039C63.5084 11.913 63.6134 11.829 63.7394 11.829H66.2804C66.4064 11.829 66.4904 11.913 66.4904 12.039V14.517C66.4904 14.643 66.5744 14.727 66.7004 14.727H68.6744C68.8004 14.727 68.8844 14.811 68.8844 14.937V16.659C68.8844 16.785 68.8004 16.869 68.6744 16.869H66.4694V22.056C66.4694 22.875 66.9314 23.085 67.4564 23.085C67.8764 23.085 68.3384 22.938 68.7164 22.707C68.8634 22.623 68.9684 22.665 68.9684 22.833V24.828C68.9684 24.933 68.9264 25.017 68.8424 25.08C68.2334 25.458 67.3724 25.71 66.4274 25.71C64.6844 25.71 63.1304 24.912 63.1304 22.476V16.869H62.2484C62.1224 16.869 62.0384 16.785 62.0384 16.659V14.937C62.0384 14.811 62.1224 14.727 62.2484 14.727H62.8154ZM73.4298 16.323C73.4298 16.638 73.7868 16.68 73.9128 16.407C74.3748 15.315 75.1308 14.496 76.6008 14.496C78.2178 14.496 78.9528 15.609 78.9528 17.373V25.29C78.9528 25.416 78.8688 25.5 78.7428 25.5H75.8238C75.6978 25.5 75.6138 25.416 75.6138 25.29V18.633C75.6138 17.709 75.2778 17.268 74.5848 17.268C73.8708 17.268 73.4298 17.709 73.4298 18.633V25.29C73.4298 25.416 73.3458 25.5 73.2198 25.5H70.3008C70.1748 25.5 70.0908 25.416 70.0908 25.29V10.548C70.0908 10.422 70.1748 10.338 70.3008 10.338H73.2198C73.3458 10.338 73.4298 10.422 73.4298 10.548V16.323Z' fill='white'/%3E%3Cpath d='M100.132 16.3203C105.58 17.3761 107.272 22.4211 107.318 27.4961C107.318 27.6101 107.226 27.7041 107.112 27.7041H100.252C100.138 27.7041 100.046 27.6121 100.046 27.5001C100.026 23.5629 99.3877 20.0896 95.4865 19.9396C95.3705 19.9356 95.2725 20.0276 95.2725 20.1456V27.5001C95.2725 27.6141 95.1806 27.7061 95.0666 27.7061H88.206C88.092 27.7061 88 27.6141 88 27.5001V8.75585C88 8.64187 88.092 8.54989 88.206 8.54989H95.0686C95.1826 8.54989 95.2745 8.64187 95.2745 8.75585V15.7764C95.2745 15.8804 95.3585 15.9644 95.4625 15.9644C95.5445 15.9644 95.6185 15.9104 95.6425 15.8324C97.4081 10.0416 100.709 8.58588 106.07 8.55189C106.184 8.55189 106.276 8.64387 106.276 8.75785V15.7604C106.276 15.8744 106.184 15.9664 106.07 15.9664H100.166C100.066 15.9664 99.9856 16.0464 99.9856 16.1464C99.9856 16.2304 100.048 16.3043 100.132 16.3203ZM118.918 20.7095V16.1704C118.918 16.0564 119.01 15.9644 119.124 15.9644H124.173C124.273 15.9644 124.353 15.8844 124.353 15.7844C124.353 15.6985 124.291 15.6245 124.207 15.6085C120.256 14.8246 118.432 12.5511 118.37 8.75585C118.368 8.64387 118.458 8.54989 118.572 8.54989H125.986C126.1 8.54989 126.192 8.64187 126.192 8.75585V11.9532C126.192 12.0672 126.284 12.1592 126.398 12.1592H130.649C130.763 12.1592 130.855 12.2511 130.855 12.3651V15.7624C130.855 15.8764 130.763 15.9684 130.649 15.9684H126.398C126.284 15.9684 126.192 16.0604 126.192 16.1744V19.8356C126.192 21.1294 126.986 21.5553 128.04 21.5553C129.692 21.5553 131.323 20.8114 131.977 20.4735C132.113 20.4035 132.277 20.5015 132.277 20.6555V26.3543C132.277 26.5063 132.193 26.6463 132.059 26.7183C131.413 27.0582 129.418 28 127.136 28C122.435 27.996 118.918 26.0824 118.918 20.7095ZM109.266 27.4981V16.1704C109.266 16.0564 109.358 15.9644 109.472 15.9644H116.334C116.448 15.9644 116.54 16.0564 116.54 16.1704V27.4981C116.54 27.6121 116.448 27.7041 116.334 27.7041H109.472C109.358 27.7021 109.266 27.6101 109.266 27.4981ZM108.876 11.4913C108.876 13.4189 110.238 14.9826 112.853 14.9826C115.469 14.9826 116.83 13.4189 116.83 11.4913C116.83 9.56369 115.471 8 112.853 8C110.238 8 108.876 9.56369 108.876 11.4913Z' fill='white'/%3E%3C/svg%3E");}@-webkit-keyframes formkit-bouncedelay-formkit-form-data-uid-e9677052f9-{0%,80%,100%{-webkit-transform:scale(0);-ms-transform:scale(0);transform:scale(0);}40%{-webkit-transform:scale(1);-ms-transform:scale(1);transform:scale(1);}}@keyframes formkit-bouncedelay-formkit-form-data-uid-e9677052f9-{0%,80%,100%{-webkit-transform:scale(0);-ms-transform:scale(0);transform:scale(0);}40%{-webkit-transform:scale(1);-ms-transform:scale(1);transform:scale(1);}}.formkit-form[data-uid="e9677052f9"] blockquote{padding:10px 20px;margin:0 0 20px;border-left:5px solid #e1e1e1;}.formkit-form[data-uid="e9677052f9"] .seva-custom-content{padding:15px;font-size:16px;color:#fff;mix-blend-mode:difference;}.formkit-form[data-uid="e9677052f9"] .formkit-modal.guard{max-width:420px;width:100%;} .formkit-form[data-uid="e9677052f9"]{max-width:700px;}.formkit-form[data-uid="e9677052f9"] [data-style="clean"]{width:100%;}.formkit-form[data-uid="e9677052f9"] .formkit-fields{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap;margin:0 auto;}.formkit-form[data-uid="e9677052f9"] .formkit-field,.formkit-form[data-uid="e9677052f9"] .formkit-submit{margin:0 0 15px 0;-webkit-flex:1 0 100%;-ms-flex:1 0 100%;flex:1 0 100%;}.formkit-form[data-uid="e9677052f9"] .formkit-powered-by-convertkit-container{margin:0;}.formkit-form[data-uid="e9677052f9"] .formkit-submit{position:static;}.formkit-form[data-uid="e9677052f9"][min-width~="700"] [data-style="clean"],.formkit-form[data-uid="e9677052f9"][min-width~="800"] [data-style="clean"]{padding:10px;padding-top:56px;}.formkit-form[data-uid="e9677052f9"][min-width~="700"] .formkit-fields[data-stacked="false"],.formkit-form[data-uid="e9677052f9"][min-width~="800"] .formkit-fields[data-stacked="false"]{margin-left:-5px;margin-right:-5px;}.formkit-form[data-uid="e9677052f9"][min-width~="700"] .formkit-fields[data-stacked="false"] .formkit-field,.formkit-form[data-uid="e9677052f9"][min-width~="800"] .formkit-fields[data-stacked="false"] .formkit-field,.formkit-form[data-uid="e9677052f9"][min-width~="700"] .formkit-fields[data-stacked="false"] .formkit-submit,.formkit-form[data-uid="e9677052f9"][min-width~="800"] .formkit-fields[data-stacked="false"] .formkit-submit{margin:0 5px 15px 5px;}.formkit-form[data-uid="e9677052f9"][min-width~="700"] .formkit-fields[data-stacked="false"] .formkit-field,.formkit-form[data-uid="e9677052f9"][min-width~="800"] .formkit-fields[data-stacked="false"] .formkit-field{-webkit-flex:100 1 auto;-ms-flex:100 1 auto;flex:100 1 auto;}.formkit-form[data-uid="e9677052f9"][min-width~="700"] .formkit-fields[data-stacked="false"] .formkit-submit,.formkit-form[data-uid="e9677052f9"][min-width~="800"] .formkit-fields[data-stacked="false"] .formkit-submit{-webkit-flex:1 1 auto;-ms-flex:1 1 auto;flex:1 1 auto;} </style></form>
+      <ul class="news">
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact us</h2>
+      <p class="lead"> Email us at <a href="mailto:consciousnessandcognition@gmail.com">consciousnessandcognition@gmail.com</a>.</p>
+    </div>
+  </section>
 </main>
-<footer class="band" id="contact"><div class="in"><span>Emily Gupta, Loyola Marymount University</span><span>Email me at <a href="mailto:emilydgupta@gmail.com">emilydgupta@gmail.com</a></span></div></footer>
 
-<script>{
-const $=i=>document.getElementById(i),s=$('screen'),say=$('say'),mask=$('mask'),M={},go=[$('run'),$('swap')],ans=[$('up'),$('dn')],li=[...$('steps').children];
-const R=['petiole','tannins','perennial','oxalic acid','rheum','flavonoids','glycosides','ascorbic acid','anthocyanins','polygonaceae','anthraquinone','victoria variety'],
-P=['diatom','copepods','autotrophs','mixotrophy','heterotrophs','cyanobacteria','silica frustules','nitrogen fixation','dinoflagellates','nano eukaryotes','calcium carbonate','carbon sequestration'];
-const primes=[['TRUST','pleasant'],['COZY','pleasant'],['GRIEF','unpleasant']];
-const pick=a=>a[Math.floor(Math.random()*a.length)];
-let G=[R.slice(0,4),P.slice(0,4)],part=0,open=false,t1=0,g=0,target='',prime;
-const show=(i,t)=>{s.textContent=t===M?'':t;mask.classList.toggle('on',t===M);li.forEach((e,k)=>e.classList.toggle('on',k===i))};
-const answer=k=>{if(!open)return;open=false;const ms=Math.round(performance.now()-t1);s.textContent=target;ans.forEach(b=>b.disabled=true);go.forEach(b=>b.disabled=false);go[0].textContent='Run another';
-  say.textContent=`${k===g?'Correct':'Not quite'}, in ${ms} ms. “${target}” is a ${g?'plankton':'rhubarb'} term. The prime was ${prime[0]}, ${prime[1]==='pleasant'?'a pleasant':'an unpleasant'} word.`};
-go[0].onclick=()=>{
-  g=Math.random()<.5?0:1;target=pick(G[g]);prime=pick(primes);
-  const seq=[[0,'+'],[800,M],[1133,prime[0]],[1266,M],[1283,target],[1583,'']];
-  go.forEach(b=>b.disabled=true);say.textContent='Watch the cross.';
-  let z=-1,t0=0;
-  const step=now=>{t0||=now;const e=now-t0+4;let i=0;while(i<5&&e>=seq[i+1][0])i++;
-    if(i!==z){const was=z;z=i;
-      if(i>=4&&was<4){t1=performance.now();open=true;ans.forEach(b=>b.disabled=false);say.textContent='Rhubarb or plankton?'}
-      if(i<5||open)show(Math.min(i,4),seq[i][1])}
-    if(i<5)requestAnimationFrame(step)};
-  requestAnimationFrame(step)};
-go[1].onclick=()=>{part=(part+4)%12;G=[R,P].map(a=>a.slice(part,part+4));$('gu').textContent=G[0].join(', ');$('gd').textContent=G[1].join(', ');s.textContent='';say.textContent='New words. Learn the two groups, then run a trial.'};
-ans.forEach((b,k)=>{b.onpointerdown=()=>answer(k);b.onclick=()=>answer(k)});
-addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key.toLowerCase();if(k==='r')answer(0);if(k==='p')answer(1)});
-}</script>
-</body></html>
+  <footer>
+  <div class="wrap"><p>Website designed &amp; maintained by Emily Gupta </p>
+    <p>© 2026 Consciousness &amp; Cognition Research Group · Loyola Marymount University </p> </div> 
+</footer>
+
+
+<script>
+  /* Bold just "it likely went to spam" in the signup success message.
+     The signup form shows that message as plain text, so HTML tags can't go inside it. */
+  (function () {
+    var phrase = 'it likely went to spam';
+    function boldPhrase(root) {
+      var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      var node;
+      while ((node = walker.nextNode())) {
+        var i = node.nodeValue.indexOf(phrase);
+        if (i === -1 || node.parentNode.tagName === 'STRONG') continue;
+        var match = node.splitText(i);
+        match.splitText(phrase.length);
+        var strong = document.createElement('strong');
+        match.parentNode.replaceChild(strong, match);
+        strong.appendChild(match);
+        return;
+      }
+    }
+    new MutationObserver(function () {
+      var alerts = document.querySelectorAll('.formkit-alert-success');
+      for (var k = 0; k < alerts.length; k++) boldPhrase(alerts[k]);
+    }).observe(document.body, { childList: true, subtree: true, characterData: true });
+  })();
+</script>
+
+<script>
+  /* Fade each section in as it scrolls into view. */
+  (function () {
+    /* Every block with its own background: each section (the Research section is split into its heading and its alternating rows). */
+    var sections = document.querySelectorAll('main > section:not(.research), .research > .wrap, .study-row');
+    if (!('IntersectionObserver' in window)) {
+      document.documentElement.classList.remove('fade-ready');
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+    sections.forEach(function (sec) { sec.classList.add('fade-section'); io.observe(sec); });
+  })();
+</script>
+</body>
+</html>
